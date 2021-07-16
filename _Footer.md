@@ -52,3 +52,6 @@
 > La clase Acumulador tendría también la posibilidad de utilizar directamente las constantes declaradas en la interfaz si las hubiera.
 
 > Para poder emplear una constante declarada en una interfaz, las clases que no implementen esa interfaz deben anteponer el identificador de la interfaz al de la constante.
+
+### BIBLIOGRAFIA:
+https://www.arkaitzgarro.com/java/capitulo-18.html
