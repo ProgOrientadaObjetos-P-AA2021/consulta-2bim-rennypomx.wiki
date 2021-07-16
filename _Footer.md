@@ -7,11 +7,11 @@
 
 ***
 
-
 # ¿Como declaramos una interfaz en java?
 > La declaración de una interfaz es similar a una clase, aunque emplea la palabra reservada interface en lugar de class y no incluye 
 > ni la declaración de variables de instancia ni la implementación del cuerpo de los métodos (sólo las cabeceras). La sintaxis de 
 > declaración de una interfaz es la siguiente:
+
 ![](https://github.com/ProgOrientadaObjetos-P-AA2021/consulta-2bim-rennypomx/blob/main/01.PNG)
 
 > Una interfaz declarada como public debe ser definida en un archivo con el mismo nombre de la interfaz y con extensión .java. Las cabeceras de los métodos declarados en el cuerpo de la interfaz se separan entre sí por caracteres de punto y coma y todos son declarados implícitamente como public y abstract (se pueden omitir). Por su parte, todas las constantes incluidas en una interfaz se declaran implícitamente como public, static y final (también se pueden omitir) y es necesario inicializarlas en la misma sentencia de declaración.
